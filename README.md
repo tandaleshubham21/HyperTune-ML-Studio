@@ -3,6 +3,8 @@
 # ⚡ HyperTune ML Studio
 **Interactive machine learning · Hyperparameter tuning · Streamlit**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -62,4 +64,4 @@ Next: verify a clean install, add reproducible splits and cross-validation, incl
 
 ---
 
-**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21) · [MIT License](LICENSE)
+**Maintained by Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21) · [MIT License](LICENSE)
