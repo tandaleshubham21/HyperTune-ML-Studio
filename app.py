@@ -229,7 +229,7 @@ def add_parameter_classifier_general(algorithm):
         params["C"] = c_regular
         # Taking fit_intercept
         fit_intercept = st.sidebar.selectbox("Fit Intercept", ("True", "False"))
-        params["fit_intercept"] = bool(fit_intercept)
+        params["fit_intercept"] = fit_intercept == "True"
         # Taking Penalty only l2 and None is supported
         penalty = st.sidebar.selectbox("Penalty", ("l2", None))
         params["penalty"] = penalty
@@ -279,7 +279,7 @@ def add_parameter_regressor(algorithm):
 
         # Taking fit_intercept
         fit_intercept = st.sidebar.selectbox("Fit Intercept", ("True", "False"))
-        params["fit_intercept"] = bool(fit_intercept)
+        params["fit_intercept"] = fit_intercept == "True"
         # Normalize does not work in linear regression
         # Taking n_jobs
         n_jobs = st.sidebar.selectbox("Number of Jobs", (None, -1))
@@ -717,7 +717,7 @@ def data_model_description(algorithm, algorithm_type, data_name, data, X, Y):
 
     # Now splitting into Testing and Training data
     # It will split into 80 % training data and 20 % Testing data
-    x_train, x_test, y_train, y_test = train_test_split(X, Y, train_size=0.8)
+    x_train, x_test, y_train, y_test = train_test_split(X, Y, train_size=0.8, random_state=42)
 
     # Training algorithm
     algo_model.fit(x_train, y_train)
