@@ -52,6 +52,10 @@ Open the local URL printed by Streamlit. The dependencies are version-pinned; a 
 | [LICENSE](LICENSE) | MIT license |
 
 ## Evaluation & roadmap
+
+The train/test split uses a fixed random seed (42), and the Fit Intercept control now correctly respects both True and False settings. The code changes have been committed but application runtime has not been independently tested.
+
+The previous [Azure deployment](https://github.com/tandaleshubham21/HyperTune-ML-Studio/actions/runs/25912207674) failed during the build stage; historical logs are unavailable. A Streamlit Community Cloud deployment is a suitable alternative.
 The application supports accuracy and regression error metrics. Performance depends on the data, preprocessing, split and parameters; the app is an experimentation tool, not a universal model benchmark.
 
 Next: verify a clean install, add reproducible splits and cross-validation, include screenshots and publish a working demo.
